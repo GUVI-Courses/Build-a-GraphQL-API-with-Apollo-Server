@@ -1,0 +1,10 @@
+// movies.js
+// In-memory movies dataset
+const movies = [
+  { id: "1", title: "Inception", director: "Christopher Nolan", year: 2010 },
+  { id: "2", title: "The Dark Knight", director: "Christopher Nolan", year: 2008 },
+  { id: "3", title: "Interstellar", director: "Christopher Nolan", year: 2014 },
+  { id: "4", title: "The Matrix", director: "The Wachowskis", year: 1999 },
+];
+
+export default movies;
